@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <div class="container">
+    <h1>Eliminar Telefono</h1>
+
+    <form action="/telefono/{{$telefonoE->id}}" method="POST">
+            @csrf
+            @method('DELETE')
+
+    <div class="input-group mb-3">
+        <span class="input-group-text">Código Cliente</span>
+        <input type="text" class="form-control" placeholder="Código Cliente" name="codigoCliente" id="codigoCliente" value="{{ $telefonoE->codigoCliente }}" readonly>
+    </div>
+    <div class="input-group mb-3">
+        <span class="input-group-text">Número de Teléfono</span>
+        <input type="text" class="form-control" placeholder="Número de Teléfono" name="numero" id="numero" value="{{ $telefonoE->numero }}" readonly>
+    </div>
+    <button type="submit" class="btn btn-danger">Eliminar Número</button>
+    </form>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
